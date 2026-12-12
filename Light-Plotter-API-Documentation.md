@@ -1,5 +1,3 @@
-# Light Plotter API
-
 ## Coordinate Space
 
 The plotter's coordinate space is a cube spanning from -1 to 1 along all three axes.
