@@ -127,4 +127,4 @@ Example response:
 
 ## Plot Queue
 
-Plots are stored for 24 hours on-site. Please make sure to save your images after rendering on the light plotter!
+Plots are stored for 24 hours on-site. (Please make sure to save your images after rendering on the light plotter)
