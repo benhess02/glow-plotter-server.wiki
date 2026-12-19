@@ -124,3 +124,7 @@ Example response:
 ```
 {"id": "7d2ff9af-6bd1-4c25-b530-292224c4faa3"}
 ```
+
+## Plot Queue
+
+Plots are stored for 24 hours on-site. Please make sure to save your images after rendering on the light plotter!
